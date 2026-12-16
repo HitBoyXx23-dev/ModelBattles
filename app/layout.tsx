@@ -1,0 +1,3 @@
+import "./globals.css"; import Link from "next/link"; import type {ReactNode} from "react";
+export const metadata={title:"ModelBattles",description:"AI power scaling, evidence and community battles."};
+export default function Layout({children}:{children:ReactNode}){return <html lang="en"><body><header><Link href="/" className="brand">MODEL<span>BATTLES</span></Link><nav><Link href="/models">Encyclopedia</Link><Link href="/arena">Battle Arena</Link><Link href="/methodology">Methodology</Link></nav></header><main>{children}</main><footer>ModelBattles · Evidence over hype · Open source</footer></body></html>}
