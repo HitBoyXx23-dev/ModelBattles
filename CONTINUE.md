@@ -15,3 +15,5 @@ Added 16 DeepSeek developer-reported measurements across R1, R1-0528, V3 and V3-
 Character-style arena now has opposing fighter cards, twelve community categories, matching-publication evidence comparisons, and PNG export with model names, scores, category results, winner and provenance label. Export disabled for incomplete or self matchups. Browser and CI tests remain outstanding. Main only.
 
 Community arena supports custom categories (1–30, names up to 60 characters, case-insensitive duplicate prevention), removing categories clears their votes, restore defaults clears votes. PNG export uses selected categories. No persistence yet. Build/browser verification outstanding. Main only.
+
+Completed matchups can now be saved, reopened and individually deleted using browser localStorage (50 entries maximum). Community categories and choices restored; evidence recalculated from current catalog. No cloud sync or immutable evidence snapshots. Build/browser testing outstanding. Main only.
