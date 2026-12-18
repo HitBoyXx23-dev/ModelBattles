@@ -3,3 +3,5 @@ Next.js foundation plus seven sourced model configurations, searchable directory
 Arena now selects catalog models and accepts profile preselection. Community scores remain manual and are not benchmark-derived.
 
 Wiki redesign: sidebar, responsive article layout, homepage counts, benchmark archive. Six configurations remain after removing unsubstantiated DeepSeek V4.1 Flash record. Twenty GPT-4.1 family measurements transcribed from https://openai.com/index/gpt-4-1/ . Developer-reported historical data only. Archive currently groups by benchmark name; before adding other publications, enforce source/protocol grouping. Build and CI status not checked. Next: profile capability sections, cross-vendor sourced catalog, independent benchmark ingestion and deployment.
+
+Structured model profiles now include summary, capability evidence mapping, benchmark tables, limitations, references, infobox, contents anchors, per-model metadata and responsive CSS. Unknown capabilities remain explicitly unsupported; no inferred numerical capability scores. Build and browser testing still outstanding. All commits on main.
