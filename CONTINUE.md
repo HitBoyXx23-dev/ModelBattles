@@ -11,3 +11,5 @@ Catalog expanded to 87 configurations across 11 developers. New entries are hist
 Added /rankings with cohort-only rankings, evidence coverage counts and unrated catalog list; methodology documents the six-metric index. Build still unverified. All changes main.
 
 Added 16 DeepSeek developer-reported measurements across R1, R1-0528, V3 and V3-0324 from official March/May 2025 changelog. Catalog now 88. Distinct cohort labels prevent mixing GPQA and AIME versions. Global provisional tier formula unchanged. Build not checked.
+
+Character-style arena now has opposing fighter cards, twelve community categories, matching-publication evidence comparisons, and PNG export with model names, scores, category results, winner and provenance label. Export disabled for incomplete or self matchups. Browser and CI tests remain outstanding. Main only.
