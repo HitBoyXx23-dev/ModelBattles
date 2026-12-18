@@ -193,8 +193,33 @@ export const models:Model[]=[
     "configuration": "Reasoning",
     "context": null,
     "status": "Historical release",
-    "source": "https://api-docs.deepseek.com/news/news250120/",
-    "benchmarks": []
+    "source": "https://api-docs.deepseek.com/updates/",
+    "benchmarks": [
+      {
+        "name": "AIME 2025",
+        "score": 70,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      },
+      {
+        "name": "GPQA",
+        "score": 71.5,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      },
+      {
+        "name": "LiveCodeBench v6",
+        "score": 63.5,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      },
+      {
+        "name": "Aider",
+        "score": 57,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      }
+    ]
   },
   {
     "id": "gpt-4o",
@@ -621,24 +646,74 @@ export const models:Model[]=[
     "name": "DeepSeek-V3",
     "developer": "DeepSeek",
     "family": "DeepSeek",
-    "release": "Unknown",
-    "configuration": "Default (not pinned)",
+    "release": "2024-12-26",
+    "configuration": "Standard",
     "context": null,
-    "status": "Catalog entry — source review pending",
-    "source": "https://github.com/deepseek-ai",
-    "benchmarks": []
+    "status": "Historical release",
+    "source": "https://api-docs.deepseek.com/updates/",
+    "benchmarks": [
+      {
+        "name": "MMLU-Pro",
+        "score": 75.9,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      },
+      {
+        "name": "GPQA (March 2025 cohort)",
+        "score": 59.1,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      },
+      {
+        "name": "AIME (March 2025 cohort)",
+        "score": 39.6,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      },
+      {
+        "name": "LiveCodeBench (March 2025 cohort)",
+        "score": 39.2,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      }
+    ]
   },
   {
     "id": "deepseek-r1-0528",
     "name": "DeepSeek-R1-0528",
     "developer": "DeepSeek",
     "family": "DeepSeek",
-    "release": "Unknown",
-    "configuration": "Default (not pinned)",
+    "release": "2025-05-28",
+    "configuration": "Reasoning",
     "context": null,
-    "status": "Catalog entry — source review pending",
-    "source": "https://github.com/deepseek-ai",
-    "benchmarks": []
+    "status": "Historical release",
+    "source": "https://api-docs.deepseek.com/updates/",
+    "benchmarks": [
+      {
+        "name": "AIME 2025",
+        "score": 87.5,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      },
+      {
+        "name": "GPQA",
+        "score": 81,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      },
+      {
+        "name": "LiveCodeBench v6",
+        "score": 73.3,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      },
+      {
+        "name": "Aider",
+        "score": 71.6,
+        "n": null,
+        "note": "Developer-reported; May 28 2025 comparison cohort."
+      }
+    ]
   },
   {
     "id": "deepseek-v3-1",
@@ -1167,5 +1242,42 @@ export const models:Model[]=[
     "status": "Catalog entry — source review pending",
     "source": "https://github.com/THUDM",
     "benchmarks": []
+  },
+  {
+    "id": "deepseek-v3-0324",
+    "name": "DeepSeek-V3-0324",
+    "developer": "DeepSeek",
+    "family": "DeepSeek",
+    "context": null,
+    "release": "2025-03-24",
+    "configuration": "Standard",
+    "status": "Historical release",
+    "source": "https://api-docs.deepseek.com/updates/",
+    "benchmarks": [
+      {
+        "name": "MMLU-Pro",
+        "score": 81.2,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      },
+      {
+        "name": "GPQA (March 2025 cohort)",
+        "score": 68.4,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      },
+      {
+        "name": "AIME (March 2025 cohort)",
+        "score": 59.4,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      },
+      {
+        "name": "LiveCodeBench (March 2025 cohort)",
+        "score": 49.2,
+        "n": null,
+        "note": "Developer-reported; March 24 2025 comparison cohort."
+      }
+    ]
   }
 ];
