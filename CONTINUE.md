@@ -13,3 +13,5 @@ Added /rankings with cohort-only rankings, evidence coverage counts and unrated 
 Added 16 DeepSeek developer-reported measurements across R1, R1-0528, V3 and V3-0324 from official March/May 2025 changelog. Catalog now 88. Distinct cohort labels prevent mixing GPQA and AIME versions. Global provisional tier formula unchanged. Build not checked.
 
 Character-style arena now has opposing fighter cards, twelve community categories, matching-publication evidence comparisons, and PNG export with model names, scores, category results, winner and provenance label. Export disabled for incomplete or self matchups. Browser and CI tests remain outstanding. Main only.
+
+Community arena supports custom categories (1–30, names up to 60 characters, case-insensitive duplicate prevention), removing categories clears their votes, restore defaults clears votes. PNG export uses selected categories. No persistence yet. Build/browser verification outstanding. Main only.
