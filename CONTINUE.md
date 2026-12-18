@@ -9,3 +9,5 @@ Structured model profiles now include summary, capability evidence mapping, benc
 Catalog expanded to 87 configurations across 11 developers. New entries are historical discovery records with generic developer source links, unknown release/context and pending source review; not exhaustive or current. Provisional tiers use equal-weight mean of six GPT-4.1 publication metrics only; thresholds 85/70/55/40/20, no hypothetical tier assignment. This is an editorial heuristic, not calibrated intelligence or independent verification. Next: validate every record, add model-specific sources and comparable independent benchmarks, document tiers on methodology page, test build. All commits main.
 
 Added /rankings with cohort-only rankings, evidence coverage counts and unrated catalog list; methodology documents the six-metric index. Build still unverified. All changes main.
+
+Added 16 DeepSeek developer-reported measurements across R1, R1-0528, V3 and V3-0324 from official March/May 2025 changelog. Catalog now 88. Distinct cohort labels prevent mixing GPQA and AIME versions. Global provisional tier formula unchanged. Build not checked.
