@@ -8,21 +8,51 @@ export const models:Model[]=[
     "release": "2025-04-14",
     "configuration": "Standard",
     "context": 1047576,
-    "status": "Deprecated",
+    "status": "Historical release",
     "source": "https://openai.com/index/gpt-4-1/",
     "specSource": "https://developers.openai.com/api/docs/models/gpt-4.1",
     "benchmarks": [
       {
-        "name": "SWE-bench Verified",
-        "score": 54.6,
-        "n": 477,
-        "note": "Developer-reported; 23 of 500 tasks excluded."
+        "name": "AIME 2024",
+        "score": 48.1,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "GPQA Diamond",
+        "score": 66.3,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "MMLU",
+        "score": 90.2,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "Aider polyglot (whole)",
+        "score": 51.6,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
       },
       {
         "name": "MultiChallenge",
         "score": 38.3,
         "n": null,
-        "note": "Developer-reported."
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "IFEval",
+        "score": 87.4,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "SWE-bench Verified",
+        "score": 54.6,
+        "n": 477,
+        "note": "23 of 500 tasks excluded."
       }
     ]
   },
@@ -36,7 +66,50 @@ export const models:Model[]=[
     "context": 1000000,
     "status": "Historical release",
     "source": "https://openai.com/index/gpt-4-1/",
-    "benchmarks": []
+    "benchmarks": [
+      {
+        "name": "AIME 2024",
+        "score": 49.6,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "GPQA Diamond",
+        "score": 65,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "MMLU",
+        "score": 87.5,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "Aider polyglot (whole)",
+        "score": 34.7,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "MultiChallenge",
+        "score": 35.8,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "IFEval",
+        "score": 84.1,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "SWE-bench Verified",
+        "score": 23.6,
+        "n": 477,
+        "note": "23 of 500 tasks excluded."
+      }
+    ]
   },
   {
     "id": "gpt-4.1-nano",
@@ -48,7 +121,44 @@ export const models:Model[]=[
     "context": 1000000,
     "status": "Historical release",
     "source": "https://openai.com/index/gpt-4-1/",
-    "benchmarks": []
+    "benchmarks": [
+      {
+        "name": "AIME 2024",
+        "score": 29.4,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "GPQA Diamond",
+        "score": 50.3,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "MMLU",
+        "score": 80.1,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "Aider polyglot (whole)",
+        "score": 9.8,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "MultiChallenge",
+        "score": 15,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      },
+      {
+        "name": "IFEval",
+        "score": 74.5,
+        "n": null,
+        "note": "OpenAI April 2025 evaluation; developer-reported."
+      }
+    ]
   },
   {
     "id": "claude-3.7-sonnet",
@@ -85,30 +195,5 @@ export const models:Model[]=[
     "status": "Historical release",
     "source": "https://api-docs.deepseek.com/news/news250120/",
     "benchmarks": []
-  },
-  {
-    "id": "deepseek-v4.1-flash-1214",
-    "name": "DeepSeek V4.1 Flash 1214",
-    "developer": "DeepSeek",
-    "family": "DeepSeek",
-    "release": "2026-12-14",
-    "configuration": "Release configuration",
-    "context": null,
-    "status": "Released",
-    "source": "https://api-docs.deepseek.com/updates/",
-    "benchmarks": [
-      {
-        "name": "OSWorld V2.1 offline subset",
-        "score": 83.3,
-        "n": 82,
-        "note": "Developer-reported; offline subset."
-      },
-      {
-        "name": "THU-ResearchMath",
-        "score": 65.7,
-        "n": 65,
-        "note": "Developer-reported; private test set."
-      }
-    ]
   }
 ];
